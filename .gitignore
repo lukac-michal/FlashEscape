@@ -1,0 +1,31 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/vendor/
+
+# Node / React
+node_modules/
+npm-debug.log
+yarn-error.log
+build/
+dist/
+.DS_Store
+*.env
+.env*.local
+
+# Backend specific .env
+src/backend/.env
+
+# Log files
+logs/
+
+# IDE / OS specific
+.vscode/
+.idea/
+*.swp
+*~ 
